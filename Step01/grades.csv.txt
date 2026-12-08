@@ -1,0 +1,4 @@
+Student, Course, Grade:
+Fetty, Physics, 62
+Grant, German, 95
+Carson, Academic Algebra, 90
